@@ -18,7 +18,7 @@ RUN npm run build
 # The stock Caddy image, with the site and its Caddyfile added, running as a
 # non-root user. Docker lets unprivileged processes bind port 80 inside the
 # container, and the caddy binary also has the capability to.
-FROM caddy:2-alpine@sha256:d8542f48d34a9cf4e4c11a478865229840e87e4c96ea3f439101f31a5d35f75f
+FROM caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
 RUN chown 65532:65532 /data /config
 COPY Caddyfile /etc/caddy/Caddyfile
 COPY --from=build /src/dist /usr/share/caddy
