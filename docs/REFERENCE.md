@@ -475,7 +475,9 @@ The editor shows a live preview that renders exactly what the viewer shows, plus
 
 BIGWORDS.PAGE can be installed as an app from the browser: **Install** in Chrome or Edge, or **Share → Add to Home Screen** on iPhone and iPad. The app opens on the editor, fullscreen where the device allows it.
 
-After the first visit, the site keeps a copy of itself, so displays, the editor and these docs work without a connection, whether installed or in a browser tab. Images from other sites (`img`) only show while online. When you're online, pages always load the latest version. Browsers can clear the copy for a site you haven't used in a while, especially in a tab; an installed app keeps it longer.
+After your first online visit, the service worker needs to finish caching the site. Before using a display offline, open its link on the device and in the browser profile you plan to use. Then turn off the network and reopen the same link to check it. A [fresh browser profile](https://cloudbrowser.tv/browser-in-browser#browser-profiles) needs its own online visit before it can do this.
+
+Once cached, displays, the editor and these docs can work offline in a browser tab or the installed app. Images from other sites (`img`) still need a network connection. The site checks the network for a newer copy, falling back to the cached page when the response is slow. Browsers can clear the copy for a site you haven't used in a while, especially in a tab; an installed app keeps it longer.
 
 ## Privacy
 
